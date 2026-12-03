@@ -1,0 +1,14 @@
+{
+  "url_inicio": "https://jkanime.net/directorio",
+  "limite": 1000,
+  "registros": 1000,
+  "completo": true,
+  "motivo": "objetivo_alcanzado",
+  "peticiones_ejecucion": 539,
+  "peticiones_totales": 1076,
+  "errores_acumulados": 38,
+  "pendientes": 13,
+  "duracion_segundos": 591.17,
+  "fecha_utc": "2026-11-07T02:00:35.846668+00:00",
+  "csv": "C:\\Users\\ferna\\OneDrive\\Documentos\\Trabajos universidad\\Septimo\\IA\\web-crawler-jkanime\\datos\\animes.csv"
+}
